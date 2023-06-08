@@ -9,6 +9,5 @@
 #### Organisation and Management
 - [Team Contract](https://github.com/annaidam/plantstein/wiki/Team-Contract)
 - [List of requirements](https://github.com/annaidam/plantstein/wiki/List-of-Requirements)
-#### [Knowledge Base](https://github.com/annaidam/plantstein/wiki/Knowledge-Base)
 
 [Edit sidebar](/_sidebar/edit)
