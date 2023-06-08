@@ -1,6 +1,6 @@
 # plant stein - Group 11
 
-<img src="uploads/d6a753919d8f32beb510d4291d2fba16/logo.png" width="40%">
+![](https://github.com/annaidam/plantstein/blob/4f35bafb28ef144a0d68b6a8db01eca67d329f62/logo.png)
 
 ## Project description
 
