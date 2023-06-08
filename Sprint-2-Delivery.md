@@ -20,3 +20,5 @@ Other than that, see the lessons learned in the previous section, but most of th
 
 # API Docs
 Can be accessed by running the server and going to [localhost:8080/docs](http://localhost:8080/docs)
+![](https://github.com/annaidam/plantstein/blob/main/api-docs.png)
+![](https://github.com/annaidam/plantstein/blob/main/api-docs-details.png)
