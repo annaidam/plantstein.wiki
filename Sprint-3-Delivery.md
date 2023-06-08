@@ -1,5 +1,3 @@
-# Scope
-
 # Challenges and Lessons Learned
 - Time management, during this sprint the team had diverse activities that required time, then we had to adjust the workload to respect the deadline. 
 - Debugging, since the project was coming to an end, we faced some bugs in the code, that by a good team communication we managed to solve.
