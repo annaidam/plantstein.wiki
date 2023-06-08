@@ -5,11 +5,10 @@
 - [Sprint 2 Delivery](https://github.com/annaidam/plantstein/wiki/Sprint-2-Delivery)
 - [Sprint 3 Delivery](https://github.com/annaidam/plantstein/wiki/Sprint-3-Delivery)
 #### Design and Codebase
-- [Design](design-and-codebase/design)
+- [Design](https://github.com/annaidam/plantstein/wiki/Design-and-Codebase)
 #### Organisation and Management
-- [Team Contract](organisation-and-management/team-contract)
-- [List of requirements](organisation-and-management/list-of-requirements)
-- [Weekly Standups and Meetings](Organisation-and-Management/Weekly-Standups-and-Meetings)
-#### [Knowledge Base](knowledge-base)
+- [Team Contract](https://github.com/annaidam/plantstein/wiki/Team-Contract)
+- [List of requirements](https://github.com/annaidam/plantstein/wiki/List-of-Requirements)
+#### [Knowledge Base](https://github.com/annaidam/plantstein/wiki/Knowledge-Base)
 
 [Edit sidebar](/_sidebar/edit)
