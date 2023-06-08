@@ -16,10 +16,10 @@
 ### Non-functional requirements
 
 * **NFR1:** The system should provide timely notifications (within 30 seconds)
-  * {- App push notifications declared out-of-scope -}
+  * App push notifications declared out-of-scope
 * **NFR2:** The app should provide all temperature measures in Celsius
 * **NFR3:** 90% of users should consider the UI prototype easy-to-use
-  * {+ Achieved &#x2713; +} 
+  * Achieved &#x2713;
 
 ### Constraints
 
