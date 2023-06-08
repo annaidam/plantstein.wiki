@@ -1,6 +1,4 @@
-# Scope
-
-## Key take-aways:
+# Key take-aways:
 - UI still WIP
 - Server almost done (by today/tomorrow)
 - Microcontroller code almost done
