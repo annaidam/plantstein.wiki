@@ -1,11 +1,5 @@
 **This is a team-internal place to write down notes, for example to collect links on how to use a certain technology.**
 
-<hr
-
-**Table of contents:**
-
-[[_TOC_]]
-
 # HTTP
 ## HTTP Request
 In our project, the client (app) will make requests to the server.
