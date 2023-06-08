@@ -1,9 +1,9 @@
 ### [Home](home)
 - [What makes us different?](home#what-makes-our-project-different-from-the-others)
 #### Sprint Delivery
-- [Sprint 1 Delivery](sprint-delivery/sprint-1-delivery)
-- [Sprint 2 Delivery](sprint-delivery/sprint-2-delivery)
-- [Sprint 3 Delivery](sprint-delivery/sprint-3-delivery)
+- [Sprint 1 Delivery](https://github.com/annaidam/plantstein/wiki/Sprint-1-Delivery)
+- [Sprint 2 Delivery](https://github.com/annaidam/plantstein/wiki/Sprint-2-Delivery)
+- [Sprint 3 Delivery](https://github.com/annaidam/plantstein/wiki/Sprint-3-Delivery)
 #### Design and Codebase
 - [Design](design-and-codebase/design)
 #### Organisation and Management
