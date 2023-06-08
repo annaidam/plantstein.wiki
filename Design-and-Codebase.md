@@ -1,15 +1,15 @@
 # System design
-![System design diagram](https://git.chalmers.se/courses/dit113/2023/group-11/plant-stein/-/raw/main/out/diagrams/system_design/System%20Design.png)
+![](https://github.com/annaidam/plantstein/blob/main/System%20Design.png)
 [Diagram source code (PlantUML)](https://git.chalmers.se/courses/dit113/2023/group-11/plant-stein/-/blob/main/diagrams/system_design.puml)
 
 The microcontroller reads data from the sensors and sends it over MQTT. The server subscribes to the relevant topics, saves the data in a database, and provides it to the app. The app lets the user interact with the system, and the microcontroller notifies the user with a sound and flashing LED when the conditions in the room change and a plant is no longer in its optimal environment.
 
 # Database design (WIP)
-![Database design diagram](uploads/d5fcef370362fedb2b49475ccee54905/database.png)
+![](https://github.com/annaidam/plantstein/blob/main/database.png)
 [Diagram source code (DBML, graphic generated using dbdiagrams.io)](https://git.chalmers.se/courses/dit113/2023/group-11/plant-stein/-/blob/main/diagrams/database.dbml)
 
 # Sensor Connectivity Map
-![sensor_connectivity_map](uploads/9f563f057ba5962ccff2ecce5c2a37d9/sensor_connectivity_map.png)
+![](https://github.com/annaidam/plantstein/blob/main/sensor_connectivity_map.png)
 
 # Sitemap
 
