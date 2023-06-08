@@ -1,5 +1,3 @@
-# Scope
-
 # Challenges and Lessons Learned
 - Lack of micro-deadlines at the start of the Sprint which would help with constant progress and making sure we're productive
 - We tried to plan as well as possible (e.g. creating a sitemap before designing the UI, creating a database model before creating the entities in Java), but we had to update e.g. the database model based on the entities sometimes, because we didn't think of some details while doing the initial design
